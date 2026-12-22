@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Muzaffer Sarıarslan — muzaffer.me">
+  <!-- Outer brutalist dark sheet -->
+  <rect x="0" y="0" width="1200" height="280" fill="#0d1117"/>
+  <rect x="6" y="6" width="1188" height="268" fill="#111315" stroke="#f5f4ef" stroke-width="4"/>
+
+  <!-- Left M Kinetic Blades cell -->
+  <rect x="6" y="6" width="248" height="268" fill="#f5f4ef" stroke="#f5f4ef" stroke-width="4"/>
+  <g fill="#0e0f10" transform="translate(55 65) scale(1.5)">
+    <polygon points="4,88 22,12 40,12 22,88"/>
+    <polygon points="44,12 60,12 48,64 32,64"/>
+    <polygon points="62,88 80,12 96,12 78,88"/>
+  </g>
+
+  <!-- Right main typographic area -->
+  <line x1="254" y1="196" x2="1194" y2="196" stroke="#f5f4ef" stroke-width="4"/>
+  <line x1="890" y1="196" x2="890" y2="274" stroke="#f5f4ef" stroke-width="4"/>
+
+  <!-- Main Name & Role -->
+  <text x="292" y="108" fill="#f5f4ef" font-family="'Libre Franklin', 'Segoe UI', Arial, sans-serif" font-size="60" font-weight="900" letter-spacing="-1.5">MUZAFFER SARIARSLAN</text>
+  <text x="294" y="156" fill="#c7c6be" font-family="'Libre Franklin', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="500">Backend, Mobile &amp; AI Systems — CS Senior</text>
+
+  <!-- Bottom left status cell -->
+  <text x="294" y="244" fill="#f5f4ef" font-family="'Libre Franklin', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700">Open for Spring 2027 Software Engineering Internship</text>
+
+  <!-- Bottom right acid-yellow CTA cell -->
+  <rect x="892" y="198" width="300" height="74" fill="#e8f020"/>
+  <text x="1042" y="245" text-anchor="middle" fill="#0e0f10" font-family="'Libre Franklin', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="900" letter-spacing="-0.5">MUZAFFER.ME</text>
+</svg>
