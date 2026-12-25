@@ -8,7 +8,7 @@
 
 ---
 
-Computer Engineering senior building clean, scalable **backend**, **mobile**, and **AI-integrated** systems.
+CS junior building clean, scalable **backend**, **mobile**, and **AI-integrated** systems.
 
 ### Selected Systems
 
